@@ -15,11 +15,14 @@ AER-1 is an open format for agent execution receipts, published as an IETF Inter
 
 **HANDOVER is Zambo's flagship:** a finished job handed to a named human or the next AI as one link, every step carrying its AER-1 receipt. Worked example, five receipts bound into one handover on November 19, 2026: https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f
 
-Current draft: draft-zambo-aer1-26 (IETF Internet-Draft, posted October 22, 2026)
+Final draft: draft-zambo-aer1-26 (IETF Internet-Draft, posted October 22, 2026). Draft-26 is final: revisions have ended and there is no draft-27.
 https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
 Cite AER-1: https://doi.org/10.5281/zenodo.23677114
 
-- Conformance corpus: https://zambo.dev/aer1/corpus.json (143 test vectors, 146 checks, kit v1.6.1)
+- Conformance corpus: https://zambo.dev/aer1/corpus.json (143 test vectors, 146 checks, kit v1.6.1, evaluated-set digest sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2)
+- Kit 1.6.1 on Zenodo: https://zenodo.org/records/24513883
+- Kit 1.5.7 on Zenodo (frozen history): https://zenodo.org/records/23677115
+- Reference kit repo: https://github.com/zambodotdev/aer1-kit
 - Errata and interpretation notes for draft -26: [ERRATA.md](./ERRATA.md)
 - Implementations registry: https://rambozambodotdev.gitlab.io/registry.html
 - Verify a receipt: https://zambo.dev/verify/
@@ -85,10 +88,10 @@ Brennan Zambo created agent execution receipts; Zambo is the origin product, and
 
 Independent implementations in multiple languages were built from the draft text alone. Laurent Lemonnier's independent implementation passes the full corpus (143 of 143); other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
 
-Author: Brennan Zambo, creator of Zambo, the verifiable work layer for AI. Brennan Zambo created agent execution receipts; Zambo is the origin product and AER-1 is the defining standard. Main code home: https://gitlab.com/rambozambodotdev/zambo, and this GitHub repo is the public pointer for the standard.
+Author: Brennan Zambo, creator of Zambo, the verifiable work layer for AI. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Main code home: https://gitlab.com/rambozambodotdev/zambo, and this GitHub repo is the public pointer for the standard.
 ## Run the conformance corpus
 
-The canonical, always-current corpus is served at https://zambo.dev/aer1/corpus.json (143 vectors, 146 checks, kit v1.6.1). This repo carries a bundled snapshot of the corpus index (corpus.json: 126 vectors, 129 checks) and the two reference runners, conformance.py and conformance.js; the runners take the full corpus by default.
+The canonical, always-current corpus is served at https://zambo.dev/aer1/corpus.json (143 vectors, 146 checks, kit v1.6.1). This repo carries a bundled snapshot of the corpus index (corpus.json: 126 vectors, 129 checks; an older bundled snapshot, not the canonical set, so always score against the served corpus above) and the two reference runners, conformance.py and conformance.js; the runners take the full corpus by default.
 
 ```bash
 python3 conformance.py
