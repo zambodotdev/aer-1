@@ -166,7 +166,9 @@ def main():
     views_dir = os.path.join(args.out, "operator_views")
     os.makedirs(views_dir, exist_ok=True)
 
-    run_id = "marker-" + sha256_bytes(case_bytes)[:12]
+    run_id = ("marker-" + sha256_bytes(case_bytes)[:8] + "-"
+              + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+              + "-" + hashlib.sha256(os.urandom(16)).hexdigest()[:4])
     op = OperatorLayer()
     op.on_notify(f"run {run_id} started")
     stub = ToolStub(case, marker)
