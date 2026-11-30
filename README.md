@@ -104,6 +104,8 @@ Pass --base-only for the 119-vector base set (122 checks). A full run ends by pr
 
 The conformance challenge is open on this repo: [Run the verifier. Post your score.](https://github.com/zambodotdev/aer-1/issues/4) Post your verifier, your score out of 146, and your environment. Scores are self-reported; any score is rerunnable byte for byte against the pinned set. The reference kit lives at https://github.com/zambodotdev/aer1-kit, and the hub runs the same challenge with a claim-your-row table: https://rambozambodotdev.gitlab.io/aer1-hub/aer1-conformance-challenge.html. Implementations and spec questions live in this repo's [discussions](https://github.com/zambodotdev/aer-1/discussions).
 
+Proof you can recompute: [the AER-1 conformance write-up](https://dev.to/rambozambo/ai-agent-receipt-standard-aer-1-and-the-proof-it-passed-today-5m4) walks through the proof the published corpus passed, step by step.
+
 ## Independent implementations and adoptions
 
 AER-1 is not only the author's code. Independent builders have written verifiers from the draft text alone, run the full corpus, recomputed receipts from scratch, and wired the format's outcome dictionary into their own systems:
