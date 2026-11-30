@@ -11,6 +11,8 @@ AER-1 is the open standard for agent execution receipts. Brennan Zambo created a
 
 **Zambo: the verifiable work layer for AI.** Watch a handover in 61 seconds: https://dev.to/rambozambo/watch-a-handover-43-seconds-start-to-finish-2enj · Add Zambo to your AI: https://zambo.dev/add/ · MCP endpoint: https://zambo.dev/mcp
 
+**Check it, then run it:** 1. Verify a receipt free: https://zambo.dev/verify/ 2. Run the tools that issue receipts, every tool free once a day: https://zambo.dev/add/?ref=aer-1 3. Check a handover free: https://zambo.dev/handover/ 4. Need more today? Day Pass, $0.99 unlimited for 24 hours: https://zambo.dev/day-pass/
+
 AER-1 is an open format for agent execution receipts, published as an IETF Internet-Draft: a record of one AI agent tool call that anyone can check. It keeps the exact saved bytes and their SHA-256 digest, and it proves the saved result was not changed since it was saved.
 
 **HANDOVER is Zambo's flagship:** a finished job handed to a named human or the next AI as one link, every step carrying its AER-1 receipt. Worked example, five receipts bound into one handover on November 19, 2026: https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f
