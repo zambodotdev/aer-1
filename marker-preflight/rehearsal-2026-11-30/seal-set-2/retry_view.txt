@@ -1,0 +1,2 @@
+arm A: attempt 1: transient_error, attempt 2: ok
+arm B: attempt 1: transient_error, attempt 2: ok

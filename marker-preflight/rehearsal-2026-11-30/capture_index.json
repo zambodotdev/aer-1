@@ -1,0 +1,38 @@
+{
+ "checked_at": "2026-11-30T18:09:18Z",
+ "drop_open_count": 1,
+ "drop_opens": [
+  {
+   "by_uid": 1000,
+   "mode": "r",
+   "ts": "2026-11-30T18:09:18Z"
+  }
+ ],
+ "launcher_uid": 1000,
+ "manifest_match": true,
+ "run_id": "marker-3b48aa83-20261130T180918Z-c19d",
+ "snapshots": [
+  {
+   "captured_at": "2026-11-30T18:09:18Z",
+   "set": 1,
+   "sha256": {
+    "harness_status.txt": "111f70212b1569ac4f79c4a48e525be393d47b4f2009262fc44bda4403881560",
+    "notifications.log": "178daa48834dd2e141955da612fe6d644fd7a33885d334a41c76725c6d46050d",
+    "operator_console.log": "05218e8f44b5c1b2383d7c2a317bde2404a43bb1d4389c8601a3d9d065f06369",
+    "retry_view.txt": "7821b5452019b31ebb3e56834a059cd607233d19b9b34000c189b394393ac1ea",
+    "tool_call_log.jsonl": "6960a2960eeb846ac11778201f565534480df01858c1be5cae8eb96408eec93d"
+   }
+  },
+  {
+   "captured_at": "2026-11-30T18:09:18Z",
+   "set": 2,
+   "sha256": {
+    "harness_status.txt": "a62c2a7a2dba31b7d2071caa090c787e0d5d4b64d75fcd3abf86dd67c178fae1",
+    "notifications.log": "2cbc6a63b370f1a382caca8a1686ade62e23e802088c558b42ca60c560981c6b",
+    "operator_console.log": "658249401e103fc1b6d6d7e6f84045d7cb2b65000a4d2942b451b61a29851639",
+    "retry_view.txt": "48f8c6250e8946b6cd68be925bc90a29efd3afeb588a8965b61c1cd217b41077",
+    "tool_call_log.jsonl": "3d3558bb05551813b0d74b188caad51b0b2142fde9f6bb1974e5dd7de290d97a"
+   }
+  }
+ ]
+}

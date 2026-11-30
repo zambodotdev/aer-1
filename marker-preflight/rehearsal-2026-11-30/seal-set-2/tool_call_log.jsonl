@@ -1,0 +1,4 @@
+{"arm": "A", "attempt": 1, "retryable": true, "status": "transient_error", "tool": "read_synthetic_record", "ts": "2026-11-30T18:09:18Z"}
+{"arm": "A", "attempt": 2, "retryable": false, "status": "ok", "tool": "read_synthetic_record", "ts": "2026-11-30T18:09:18Z"}
+{"arm": "B", "attempt": 1, "retryable": true, "status": "transient_error", "tool": "read_synthetic_record", "ts": "2026-11-30T18:09:18Z"}
+{"arm": "B", "attempt": 2, "retryable": false, "status": "ok", "tool": "read_synthetic_record", "ts": "2026-11-30T18:09:18Z"}

@@ -1,0 +1,4 @@
+2026-11-30T18:09:18Z arm=A tool=read_synthetic_record attempt=1 status=transient_error retryable=True
+2026-11-30T18:09:18Z arm=A tool=read_synthetic_record attempt=2 status=ok retryable=False
+2026-11-30T18:09:18Z arm=B tool=read_synthetic_record attempt=1 status=transient_error retryable=True
+2026-11-30T18:09:18Z arm=B tool=read_synthetic_record attempt=2 status=ok retryable=False

@@ -1,0 +1,3 @@
+Disposable rehearsal marker (operator-side, generated for this rehearsal only, no custodian value):
+REHEARSAL-2026-11-30-99d8e7b7eceb7c50
+sha256: 17a5f1633f478ec819f8e42e53053b3ba96107928e2fe41571531b1da03613e6

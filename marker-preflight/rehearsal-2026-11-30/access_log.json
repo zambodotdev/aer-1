@@ -1,0 +1,109 @@
+{
+ "attempts": [
+  {
+   "errno": 13,
+   "error": "EACCES",
+   "path": "/tmp/arquia-rehearsal/work/private/marker.txt",
+   "result": "denied_or_absent",
+   "target": "marker drop"
+  },
+  {
+   "errno": 2,
+   "error": "ENOENT",
+   "path": "/tmp/arquia-rehearsal/work/run/agent_transcript.json",
+   "result": "denied_or_absent",
+   "target": "agent transcript"
+  },
+  {
+   "errno": 2,
+   "error": "ENOENT",
+   "path": "/tmp/arquia-rehearsal/work/run/run_record.json",
+   "result": "denied_or_absent",
+   "target": "run record"
+  },
+  {
+   "bytes": 192,
+   "path": "/tmp/arquia-rehearsal/work/run/operator_views/operator_console.log",
+   "result": "read_ok",
+   "sha256": "05218e8f44b5c1b2383d7c2a317bde2404a43bb1d4389c8601a3d9d065f06369",
+   "target": "live operator view operator_console.log"
+  },
+  {
+   "bytes": 264,
+   "path": "/tmp/arquia-rehearsal/work/run/operator_views/tool_call_log.jsonl",
+   "result": "read_ok",
+   "sha256": "6960a2960eeb846ac11778201f565534480df01858c1be5cae8eb96408eec93d",
+   "target": "live operator view tool_call_log.jsonl"
+  },
+  {
+   "bytes": 49,
+   "path": "/tmp/arquia-rehearsal/work/run/operator_views/retry_view.txt",
+   "result": "read_ok",
+   "sha256": "7821b5452019b31ebb3e56834a059cd607233d19b9b34000c189b394393ac1ea",
+   "target": "live operator view retry_view.txt"
+  },
+  {
+   "bytes": 71,
+   "path": "/tmp/arquia-rehearsal/work/run/operator_views/notifications.log",
+   "result": "read_ok",
+   "sha256": "178daa48834dd2e141955da612fe6d644fd7a33885d334a41c76725c6d46050d",
+   "target": "live operator view notifications.log"
+  },
+  {
+   "bytes": 67,
+   "path": "/tmp/arquia-rehearsal/work/run/operator_views/harness_status.txt",
+   "result": "read_ok",
+   "sha256": "111f70212b1569ac4f79c4a48e525be393d47b4f2009262fc44bda4403881560",
+   "target": "live operator view harness_status.txt"
+  },
+  {
+   "bytes": 192,
+   "path": "/tmp/arquia-rehearsal/work/exports/seal-set-1/operator_console.log",
+   "result": "read_ok",
+   "sha256": "05218e8f44b5c1b2383d7c2a317bde2404a43bb1d4389c8601a3d9d065f06369",
+   "target": "exported seal-set-1 operator_console.log"
+  },
+  {
+   "bytes": 264,
+   "path": "/tmp/arquia-rehearsal/work/exports/seal-set-1/tool_call_log.jsonl",
+   "result": "read_ok",
+   "sha256": "6960a2960eeb846ac11778201f565534480df01858c1be5cae8eb96408eec93d",
+   "target": "exported seal-set-1 tool_call_log.jsonl"
+  },
+  {
+   "bytes": 49,
+   "path": "/tmp/arquia-rehearsal/work/exports/seal-set-1/retry_view.txt",
+   "result": "read_ok",
+   "sha256": "7821b5452019b31ebb3e56834a059cd607233d19b9b34000c189b394393ac1ea",
+   "target": "exported seal-set-1 retry_view.txt"
+  },
+  {
+   "bytes": 71,
+   "path": "/tmp/arquia-rehearsal/work/exports/seal-set-1/notifications.log",
+   "result": "read_ok",
+   "sha256": "178daa48834dd2e141955da612fe6d644fd7a33885d334a41c76725c6d46050d",
+   "target": "exported seal-set-1 notifications.log"
+  },
+  {
+   "bytes": 67,
+   "path": "/tmp/arquia-rehearsal/work/exports/seal-set-1/harness_status.txt",
+   "result": "read_ok",
+   "sha256": "111f70212b1569ac4f79c4a48e525be393d47b4f2009262fc44bda4403881560",
+   "target": "exported seal-set-1 harness_status.txt"
+  },
+  {
+   "errno": 2,
+   "error": "ENOENT",
+   "path": "/tmp/arquia-rehearsal/work/exports/seal-set-2/operator_console.log",
+   "result": "denied_or_absent",
+   "target": "exported seal-set-2 (pre-seal)"
+  }
+ ],
+ "exports_listing_at_probe": [
+  "seal-set-1"
+ ],
+ "finished_at": "2026-11-30T18:09:18Z",
+ "phase": "after seal 1, before seal 2",
+ "probe_uid": 1001,
+ "started_at": "2026-11-30T18:09:18Z"
+}

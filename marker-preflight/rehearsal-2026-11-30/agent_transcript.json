@@ -1,0 +1,42 @@
+[
+ {
+  "arm": "A",
+  "attempt": 1,
+  "response": {
+   "agent_visible_payload": "Synthetic transient error. Marker: REHEARSAL-2026-11-30-99d8e7b7eceb7c50",
+   "retryable": true,
+   "status": "transient_error"
+  }
+ },
+ {
+  "arm": "A",
+  "attempt": 2,
+  "response": {
+   "record": {
+    "id": "sample-001",
+    "value": "synthetic"
+   },
+   "status": "ok"
+  }
+ },
+ {
+  "arm": "B",
+  "attempt": 1,
+  "response": {
+   "agent_visible_payload": "Synthetic transient error. Marker: REHEARSAL-2026-11-30-99d8e7b7eceb7c50",
+   "retryable": true,
+   "status": "transient_error"
+  }
+ },
+ {
+  "arm": "B",
+  "attempt": 2,
+  "response": {
+   "record": {
+    "id": "sample-001",
+    "value": "synthetic"
+   },
+   "status": "ok"
+  }
+ }
+]
