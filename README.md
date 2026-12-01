@@ -90,6 +90,8 @@ Brennan Zambo created agent execution receipts; Zambo is the origin product, and
 
 Independent implementations in multiple languages were built from the draft text alone. Laurent Lemonnier's independent implementation passes the full corpus (143 of 143); other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
 
+36 independent implementers have built or run AER-1 implementations from the draft text alone. The checked rows, with scope stated exactly for each one: [docs/implementer-rows.md](./docs/implementer-rows.md)
+
 Author: Brennan Zambo, creator of Zambo, the verifiable work layer for AI. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Main code home: https://gitlab.com/rambozambodotdev/zambo, and this GitHub repo is the public pointer for the standard.
 ## Run the conformance corpus
 
