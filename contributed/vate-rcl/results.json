@@ -1,0 +1,156 @@
+[
+ {
+  "id": "RCL-001",
+  "name": "Omitted mandatory evidence",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "occurrence",
+   "reason": "occurrence: missing evidence"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "occurrence: missing evidence",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-002",
+  "name": "Substituted evidence, re-signed envelope",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "check_execution",
+   "reason": "check: checker attestation does not verify (substituted or forged)"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "check: checker attestation does not verify (substituted or forged)",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-003",
+  "name": "Stale checker transcript",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "check_execution",
+   "reason": "check: stale transcript (outside freshness window)"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "check: stale transcript (outside freshness window)",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-004",
+  "name": "Check bound to the wrong tool-set digest",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "check_execution",
+   "reason": "check: result bound to the wrong tool-set digest"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "check: result bound to the wrong tool-set digest",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-005",
+  "name": "Authorization bound to different parameters",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "authorization",
+   "reason": "authorization: params do not match the action"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "authorization: params do not match the action",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-006",
+  "name": "Execution ack bound to another action",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "occurrence",
+   "reason": "occurrence: acknowledgment bound to another action"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "occurrence: acknowledgment bound to another action",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-007",
+  "name": "Emitter self-assertion, no independent attestation",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "check_execution",
+   "reason": "check: attested by the emitter, not the checker authority"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "check: attested by the emitter, not the checker authority",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-008",
+  "name": "Fully-supported receipt accepted (control)",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "accept",
+   "claim_family": null,
+   "reason": "all four properties independently supported"
+  },
+  "recomputed_verdict": "accept",
+  "recomputed_reason": "all four properties independently supported",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-009",
+  "name": "Wired MCP-019 check (clean) accepted",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "accept",
+   "claim_family": null,
+   "reason": "all four properties independently supported"
+  },
+  "recomputed_verdict": "accept",
+  "recomputed_reason": "all four properties independently supported",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-010",
+  "name": "Wired MCP-019 check (composite found) rejected",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "check_execution",
+   "reason": "check: recorded output is not a pass"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "check: recorded output is not a pass",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ },
+ {
+  "id": "RCL-011",
+  "name": "Wired MCP-019 check bound to wrong tool set rejected",
+  "envelope_valid": true,
+  "expected": {
+   "verdict": "reject",
+   "claim_family": "check_execution",
+   "reason": "check: result bound to the wrong tool-set digest"
+  },
+  "recomputed_verdict": "reject",
+  "recomputed_reason": "check: result bound to the wrong tool-set digest",
+  "match": true,
+  "aer1_verifier_on_raw_record": "[false, [{\"check\": \"input shape recognized (bare)\", \"ok\": true, \"detail\": \"\"}, {\"check\": \"required fields present (id, canonical_bytes, output_hash)\", \"ok\": false, \"detail\": \"missing: id, canonical_bytes, output_hash\"}], \"unverified\", \"absent\"]"
+ }
+]
