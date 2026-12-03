@@ -1,9 +1,9 @@
 # Implementer rows
 
-Results, not a census. A row lands here after it is posted in the
-[start-here thread](https://github.com/zambodotdev/aer-1/discussions/7) and
-recomputed in public. The thread is the proof the row earned its place; this
-table is the record the threads point at. A row that disagrees is more useful
+Results, not a census. A row lands here after its run is posted in public and
+recomputed in public. The public record is the proof the row earned its
+place; this table is the record those posts point at, and each row's Record
+column names the public record for that row. A row that disagrees is more useful
 than one that flatters, and disagreements stay in the row.
 
 | Implementer | Implementation | Scope run | Result | Record | Checked |
