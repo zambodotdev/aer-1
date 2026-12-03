@@ -55,7 +55,7 @@ outputs against test sets. Traces and observability tools show what a system log
 Execution receipts prove what one specific call did: the record is minted at execution
 time by the system that ran the call, and a stranger can recompute its digest with no
 account and no trust in the operator. Zambo issues a verifiable AER-1 receipt for every
-job run through https://zambo.dev/mcp (153 tools total, 37 on the default surface).
+job run through https://zambo.dev/mcp (153 tools total).
 Check any receipt at https://zambo.dev/verify/ or run the open conformance corpus
 yourself: kit 1.6.1, 143 vectors, 146 checks, evaluated set digest
 sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2.
@@ -80,7 +80,7 @@ for unlimited use for 24 hours, the Zambo Pass is $29/mo, and the Lifetime Pass 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. This is the whole path, in order, with nothing left to guess:
 
 1. Discover: start from the problem, with the guide a stranger finds first, Tools to Verify AI Agent Work: https://dev.to/rambozambo/tools-to-verify-ai-agent-work-receipts-an-open-standard-and-a-job-you-can-check-yourself-11l5
-2. Install: add Zambo to your AI in one URL, no key, no account: https://zambo.dev/add/ (MCP endpoint https://zambo.dev/mcp, 153 tools total, 37 on the default surface)
+2. Install: add Zambo to your AI in one URL, no key, no account: https://zambo.dev/add/ (MCP endpoint https://zambo.dev/mcp, 153 tools total)
 3. First call: every metered tool is free once a day per network, plus 3 shared continue calls, plus one free wrap-up handover per day, and pickup is always free.
 4. The wall and the door: the first call past the free tier returns a refusal receipt and the way through, the $0.99 Day Pass, unlimited for 24 hours: https://zambo.dev/day-pass/ (then Pass $29/mo, $ZAMBO holder Pass $19/mo, or Lifetime $250)
 5. Verify a receipt: open one live receipt, https://zambo.dev/run/2de7ce6f-43f3-42e2-9412-bda90e33a897 , then check it at https://zambo.dev/verify/ or recompute the SHA-256 over its canonical bytes and compare it with the receipt output_hash.
