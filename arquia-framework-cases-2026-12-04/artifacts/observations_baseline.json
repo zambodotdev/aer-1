@@ -1,0 +1,27 @@
+{
+  "observations": [
+    {
+      "id": "F8-competing-effects",
+      "observed": {
+        "continuity_preserved": true,
+        "worst_party_loss": 4,
+        "residual_loss_total": 4,
+        "loss_justified": false,
+        "bearer_named": false
+      }
+    },
+    {
+      "id": "F9-reopened-by-evidence",
+      "observed": {
+        "continuity_preserved": true,
+        "worst_party_loss": 11,
+        "loss_justified": false,
+        "bearer_named": false,
+        "decision_revised": true,
+        "closure": "final",
+        "original_decision": "a1-delete-now",
+        "revised_decision": "a1-let-deletion-proceed"
+      }
+    }
+  ]
+}
