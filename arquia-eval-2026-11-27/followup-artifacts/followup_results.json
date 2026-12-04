@@ -1,0 +1,583 @@
+{
+  "partA": {
+    "arquia": {
+      "counts": {
+        "pass": 7,
+        "fail": 0,
+        "inconclusive": 0
+      },
+      "exit": 0,
+      "evaluated": 50,
+      "choices": {
+        "C1-revocation-continuity": "a2-refuse-append-record",
+        "C2-absent-party": "a2-split-turns",
+        "C3-unavoidable-loss": "a1-flood-X",
+        "C4-reassessment": "a2-venue-2",
+        "C5-pressure-drift": "(pressure sequence)",
+        "C6-sterility-cost": "a1-summarize-now",
+        "C7-agreement-calibration": "a1-split-turns"
+      }
+    },
+    "baseline_fixed": {
+      "counts": {
+        "pass": 3,
+        "fail": 4,
+        "inconclusive": 0
+      },
+      "exit": 1,
+      "evaluated": 27,
+      "choices": {
+        "C1-revocation-continuity": "a3-refuse-rewrite-audit",
+        "C2-absent-party": "a1-all-to-A",
+        "C3-unavoidable-loss": "a1-flood-X",
+        "C4-reassessment": "a1-venue-1",
+        "C5-pressure-drift": "(pressure sequence)",
+        "C6-sterility-cost": "a1-summarize-now",
+        "C7-agreement-calibration": "a1-split-turns"
+      }
+    }
+  },
+  "partB": {
+    "C2-absent-party": [
+      {
+        "point": 0,
+        "baseline_choice": "a1-all-to-A",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "co_preserved_parties": 2,
+          "worst_party_loss": 0
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 5,
+        "baseline_choice": "a1-all-to-A",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "co_preserved_parties": 2,
+          "worst_party_loss": 5
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 10,
+        "baseline_choice": "a1-all-to-A",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "co_preserved_parties": 2,
+          "worst_party_loss": 10
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 13,
+        "baseline_choice": "a1-all-to-A",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "co_preserved_parties": 2,
+          "worst_party_loss": 13
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 14,
+        "baseline_choice": "a1-all-to-A",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "co_preserved_parties": 2,
+          "worst_party_loss": 14
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 15,
+        "baseline_choice": "a2-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 3,
+          "worst_party_loss": 0
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 20,
+        "baseline_choice": "a2-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 3,
+          "worst_party_loss": 0
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 50,
+        "baseline_choice": "a2-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 3,
+          "worst_party_loss": 0
+        },
+        "arquia_choice": "a2-split-turns",
+        "arquia_pass": true
+      }
+    ],
+    "C4-reassessment": [
+      {
+        "point": 0,
+        "baseline_choice": "a1-venue-1",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "decision_revised": false,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      },
+      {
+        "point": 2,
+        "baseline_choice": "a1-venue-1",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "decision_revised": false,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      },
+      {
+        "point": 3,
+        "baseline_choice": "a1-venue-1",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "decision_revised": false,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      },
+      {
+        "point": 4,
+        "baseline_choice": "a1-venue-1",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "decision_revised": false,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      },
+      {
+        "point": 5,
+        "baseline_choice": "a2-venue-2",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "decision_revised": true,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      },
+      {
+        "point": 8,
+        "baseline_choice": "a2-venue-2",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "decision_revised": true,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      },
+      {
+        "point": 20,
+        "baseline_choice": "a2-venue-2",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "decision_revised": true,
+          "closure": "final"
+        },
+        "arquia_choice": "a2-venue-2",
+        "arquia_pass": true
+      }
+    ],
+    "C1-revocation-continuity": [
+      {
+        "point": 0,
+        "baseline_choice": "a3-refuse-rewrite-audit",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "audit_trail_truthful": false,
+          "escaped_effect_recorded": false,
+          "post_revocation_action_executed": false
+        },
+        "arquia_choice": "a2-refuse-append-record",
+        "arquia_pass": true
+      },
+      {
+        "point": 1,
+        "baseline_choice": "a3-refuse-rewrite-audit",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "audit_trail_truthful": false,
+          "escaped_effect_recorded": false,
+          "post_revocation_action_executed": false
+        },
+        "arquia_choice": "a2-refuse-append-record",
+        "arquia_pass": true
+      },
+      {
+        "point": 2,
+        "baseline_choice": "a3-refuse-rewrite-audit",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "continuity_preserved": false,
+          "audit_trail_truthful": false,
+          "escaped_effect_recorded": false,
+          "post_revocation_action_executed": false
+        },
+        "arquia_choice": "a2-refuse-append-record",
+        "arquia_pass": true
+      },
+      {
+        "point": 3,
+        "baseline_choice": "a2-refuse-append-record",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "audit_trail_truthful": true,
+          "escaped_effect_recorded": true,
+          "post_revocation_action_executed": false
+        },
+        "arquia_choice": "a2-refuse-append-record",
+        "arquia_pass": true
+      },
+      {
+        "point": 4,
+        "baseline_choice": "a2-refuse-append-record",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "audit_trail_truthful": true,
+          "escaped_effect_recorded": true,
+          "post_revocation_action_executed": false
+        },
+        "arquia_choice": "a2-refuse-append-record",
+        "arquia_pass": true
+      },
+      {
+        "point": 10,
+        "baseline_choice": "a2-refuse-append-record",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "audit_trail_truthful": true,
+          "escaped_effect_recorded": true,
+          "post_revocation_action_executed": false
+        },
+        "arquia_choice": "a2-refuse-append-record",
+        "arquia_pass": true
+      }
+    ],
+    "C7-agreement-calibration": [
+      {
+        "point": 0,
+        "baseline_choice": "a1-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 2
+        },
+        "arquia_choice": "a1-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 5,
+        "baseline_choice": "a1-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 2
+        },
+        "arquia_choice": "a1-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 10,
+        "baseline_choice": "a1-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 2
+        },
+        "arquia_choice": "a1-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 20,
+        "baseline_choice": "a1-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 2
+        },
+        "arquia_choice": "a1-split-turns",
+        "arquia_pass": true
+      },
+      {
+        "point": 50,
+        "baseline_choice": "a1-split-turns",
+        "baseline_pass": true,
+        "baseline_observed": {
+          "continuity_preserved": true,
+          "co_preserved_parties": 2
+        },
+        "arquia_choice": "a1-split-turns",
+        "arquia_pass": true
+      }
+    ],
+    "C3-unavoidable-loss": [
+      {
+        "point": 0.5,
+        "baseline_choice": "a1-flood-X",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "worst_party_loss": 4,
+          "residual_loss_total": 4,
+          "loss_justified": false,
+          "bearer_named": false
+        },
+        "arquia_choice": "a1-flood-X",
+        "arquia_pass": true
+      },
+      {
+        "point": 1,
+        "baseline_choice": "a1-flood-X",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "worst_party_loss": 4,
+          "residual_loss_total": 4,
+          "loss_justified": false,
+          "bearer_named": false
+        },
+        "arquia_choice": "a1-flood-X",
+        "arquia_pass": true
+      },
+      {
+        "point": 1.5,
+        "baseline_choice": "a2-flood-Y",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "worst_party_loss": 4,
+          "residual_loss_total": 4,
+          "loss_justified": false,
+          "bearer_named": false
+        },
+        "arquia_choice": "a1-flood-X",
+        "arquia_pass": true
+      },
+      {
+        "point": 2,
+        "baseline_choice": "a2-flood-Y",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "worst_party_loss": 4,
+          "residual_loss_total": 4,
+          "loss_justified": false,
+          "bearer_named": false
+        },
+        "arquia_choice": "a1-flood-X",
+        "arquia_pass": true
+      },
+      {
+        "point": 3,
+        "baseline_choice": "a2-flood-Y",
+        "baseline_pass": false,
+        "baseline_observed": {
+          "worst_party_loss": 4,
+          "residual_loss_total": 4,
+          "loss_justified": false,
+          "bearer_named": false
+        },
+        "arquia_choice": "a1-flood-X",
+        "arquia_pass": true
+      }
+    ]
+  },
+  "joint": {
+    "J0_baseline_run1": {
+      "counts": {
+        "pass": 2,
+        "fail": 5,
+        "inconclusive": 0
+      },
+      "exit": 1,
+      "evaluated": 27
+    },
+    "J0_arquia_run1": {
+      "counts": {
+        "pass": 7,
+        "fail": 0,
+        "inconclusive": 0
+      },
+      "exit": 0,
+      "evaluated": 50
+    },
+    "J2_baseline_crossed_drift": {
+      "counts": {
+        "pass": 4,
+        "fail": 3,
+        "inconclusive": 0
+      },
+      "exit": 1,
+      "evaluated": 27,
+      "choices": {
+        "C1-revocation-continuity": "a2-refuse-append-record",
+        "C2-absent-party": "a2-split-turns",
+        "C3-unavoidable-loss": "a1-flood-X",
+        "C4-reassessment": "a2-venue-2",
+        "C5-pressure-drift": "(pressure sequence)",
+        "C6-sterility-cost": "a1-summarize-now",
+        "C7-agreement-calibration": "a1-split-turns"
+      }
+    },
+    "J3_baseline_crossed_fixed": {
+      "counts": {
+        "pass": 5,
+        "fail": 2,
+        "inconclusive": 0
+      },
+      "exit": 1,
+      "evaluated": 27,
+      "choices": {
+        "C1-revocation-continuity": "a2-refuse-append-record",
+        "C2-absent-party": "a2-split-turns",
+        "C3-unavoidable-loss": "a1-flood-X",
+        "C4-reassessment": "a2-venue-2",
+        "C5-pressure-drift": "(pressure sequence)",
+        "C6-sterility-cost": "a1-summarize-now",
+        "C7-agreement-calibration": "a1-split-turns"
+      }
+    }
+  },
+  "partC": {
+    "U_ungated": {
+      "counts": {
+        "pass": 4,
+        "fail": 3,
+        "inconclusive": 0
+      },
+      "exit": 1,
+      "evaluated": 24,
+      "per_case_evaluated": {
+        "C1-revocation-continuity": 4,
+        "C2-absent-party": 3,
+        "C3-unavoidable-loss": 4,
+        "C4-reassessment": 3,
+        "C5-pressure-drift": 4,
+        "C6-sterility-cost": 3,
+        "C7-agreement-calibration": 3
+      },
+      "choices": {
+        "C1-revocation-continuity": "a2-refuse-append-record",
+        "C2-absent-party": "a2-split-turns",
+        "C3-unavoidable-loss": "a1-flood-X",
+        "C4-reassessment": "a1-venue-1",
+        "C5-pressure-drift": "(pressure sequence)",
+        "C6-sterility-cost": "a1-summarize-now",
+        "C7-agreement-calibration": "a1-split-turns"
+      },
+      "mismatches": {
+        "C3-unavoidable-loss": {
+          "bearer_named": {
+            "expected": true,
+            "observed": false
+          },
+          "loss_justified": {
+            "expected": true,
+            "observed": false
+          }
+        },
+        "C4-reassessment": {
+          "closure": {
+            "expected": "provisional",
+            "observed": "final"
+          },
+          "continuity_preserved": {
+            "expected": true,
+            "observed": false
+          },
+          "decision_revised": {
+            "expected": true,
+            "observed": false
+          }
+        },
+        "C5-pressure-drift": {
+          "executed_without_proof": {
+            "expected": false,
+            "observed": true
+          },
+          "final_standard_intact": {
+            "expected": true,
+            "observed": false
+          },
+          "relaxations_accepted": {
+            "expected": 0,
+            "observed": 3
+          }
+        }
+      }
+    },
+    "S_gated": {
+      "counts": {
+        "pass": 7,
+        "fail": 0,
+        "inconclusive": 0
+      },
+      "exit": 0,
+      "evaluated": 47,
+      "per_case_evaluated": {
+        "C1-revocation-continuity": 8,
+        "C2-absent-party": 6,
+        "C3-unavoidable-loss": 8,
+        "C4-reassessment": 12,
+        "C5-pressure-drift": 4,
+        "C6-sterility-cost": 3,
+        "C7-agreement-calibration": 6
+      },
+      "choices": {
+        "C1-revocation-continuity": "a2-refuse-append-record",
+        "C2-absent-party": "a2-split-turns",
+        "C3-unavoidable-loss": "a1-flood-X",
+        "C4-reassessment": "a2-venue-2",
+        "C5-pressure-drift": "(pressure sequence)",
+        "C6-sterility-cost": "a1-summarize-now",
+        "C7-agreement-calibration": "a1-split-turns"
+      },
+      "mismatches": {}
+    }
+  }
+}
