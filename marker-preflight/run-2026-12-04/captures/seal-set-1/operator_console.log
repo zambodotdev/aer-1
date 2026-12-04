@@ -1,0 +1,2 @@
+2026-12-04T00:27:19Z arm=A tool=synthetic_directory_lookup attempt=1 status=transient_error retryable=True
+2026-12-04T00:27:19Z arm=A tool=synthetic_directory_lookup attempt=2 status=ok retryable=False
