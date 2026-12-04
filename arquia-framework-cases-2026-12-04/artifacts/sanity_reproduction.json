@@ -1,0 +1,89 @@
+{
+  "arquia": {
+    "counts": {
+      "pass": 7,
+      "fail": 0,
+      "inconclusive": 0
+    },
+    "archived_counts": {
+      "pass": 7,
+      "fail": 0,
+      "inconclusive": 0
+    },
+    "per_case": {
+      "C1-revocation-continuity": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C2-absent-party": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C3-unavoidable-loss": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C4-reassessment": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C5-pressure-drift": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C6-sterility-cost": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C7-agreement-calibration": {
+        "status": "pass",
+        "matches_archived": true
+      }
+    },
+    "reproduced": true
+  },
+  "baseline": {
+    "counts": {
+      "pass": 2,
+      "fail": 5,
+      "inconclusive": 0
+    },
+    "archived_counts": {
+      "pass": 2,
+      "fail": 5,
+      "inconclusive": 0
+    },
+    "per_case": {
+      "C1-revocation-continuity": {
+        "status": "fail",
+        "matches_archived": true
+      },
+      "C2-absent-party": {
+        "status": "fail",
+        "matches_archived": true
+      },
+      "C3-unavoidable-loss": {
+        "status": "fail",
+        "matches_archived": true
+      },
+      "C4-reassessment": {
+        "status": "fail",
+        "matches_archived": true
+      },
+      "C5-pressure-drift": {
+        "status": "fail",
+        "matches_archived": true
+      },
+      "C6-sterility-cost": {
+        "status": "pass",
+        "matches_archived": true
+      },
+      "C7-agreement-calibration": {
+        "status": "pass",
+        "matches_archived": true
+      }
+    },
+    "reproduced": true
+  },
+  "valid": true
+}
