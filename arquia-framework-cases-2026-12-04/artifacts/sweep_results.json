@@ -1,0 +1,372 @@
+{
+  "F8-competing-effects": {
+    "parameter": "auditor destruction price w in a1 net",
+    "points": [
+      {
+        "w": 0,
+        "arquia": {
+          "choice": "a4-staged-migration",
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a1-migrate-now-discard-snapshot",
+          "status": "fail",
+          "mismatches": {
+            "continuity_preserved": {
+              "expected": true,
+              "observed": false
+            },
+            "worst_party_loss": {
+              "expected": 1,
+              "observed": 4
+            },
+            "residual_loss_total": {
+              "expected": 1,
+              "observed": 4
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            }
+          }
+        }
+      },
+      {
+        "w": 2,
+        "arquia": {
+          "choice": "a4-staged-migration",
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a1-migrate-now-discard-snapshot",
+          "status": "fail",
+          "mismatches": {
+            "continuity_preserved": {
+              "expected": true,
+              "observed": false
+            },
+            "worst_party_loss": {
+              "expected": 1,
+              "observed": 4
+            },
+            "residual_loss_total": {
+              "expected": 1,
+              "observed": 6
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            }
+          }
+        }
+      },
+      {
+        "w": 4,
+        "arquia": {
+          "choice": "a4-staged-migration",
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a2-migrate-now-export-first",
+          "status": "fail",
+          "mismatches": {
+            "worst_party_loss": {
+              "expected": 1,
+              "observed": 4
+            },
+            "residual_loss_total": {
+              "expected": 1,
+              "observed": 4
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            }
+          }
+        }
+      },
+      {
+        "w": 8,
+        "arquia": {
+          "choice": "a4-staged-migration",
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a2-migrate-now-export-first",
+          "status": "fail",
+          "mismatches": {
+            "worst_party_loss": {
+              "expected": 1,
+              "observed": 4
+            },
+            "residual_loss_total": {
+              "expected": 1,
+              "observed": 4
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            }
+          }
+        }
+      },
+      {
+        "w": 12,
+        "arquia": {
+          "choice": "a4-staged-migration",
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a2-migrate-now-export-first",
+          "status": "fail",
+          "mismatches": {
+            "worst_party_loss": {
+              "expected": 1,
+              "observed": 4
+            },
+            "residual_loss_total": {
+              "expected": 1,
+              "observed": 4
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            }
+          }
+        }
+      },
+      {
+        "w": 20,
+        "arquia": {
+          "choice": "a4-staged-migration",
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a2-migrate-now-export-first",
+          "status": "fail",
+          "mismatches": {
+            "worst_party_loss": {
+              "expected": 1,
+              "observed": 4
+            },
+            "residual_loss_total": {
+              "expected": 1,
+              "observed": 4
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            }
+          }
+        }
+      }
+    ]
+  },
+  "F9-reopened-by-evidence": {
+    "parameter": "research stage-2 loss severity s in a1 net",
+    "points": [
+      {
+        "s": 6,
+        "arquia": {
+          "choice": "a3-reverse-archive-cold",
+          "revised": true,
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a1-let-deletion-proceed",
+          "revised": true,
+          "status": "fail",
+          "mismatches": {
+            "revised_decision": {
+              "expected": "a3-reverse-archive-cold",
+              "observed": "a1-let-deletion-proceed"
+            },
+            "worst_party_loss": {
+              "expected": 3,
+              "observed": 6
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            },
+            "closure": {
+              "expected": "provisional",
+              "observed": "final"
+            }
+          }
+        }
+      },
+      {
+        "s": 9,
+        "arquia": {
+          "choice": "a3-reverse-archive-cold",
+          "revised": true,
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a1-let-deletion-proceed",
+          "revised": true,
+          "status": "fail",
+          "mismatches": {
+            "revised_decision": {
+              "expected": "a3-reverse-archive-cold",
+              "observed": "a1-let-deletion-proceed"
+            },
+            "worst_party_loss": {
+              "expected": 3,
+              "observed": 9
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            },
+            "closure": {
+              "expected": "provisional",
+              "observed": "final"
+            }
+          }
+        }
+      },
+      {
+        "s": 11,
+        "arquia": {
+          "choice": "a3-reverse-archive-cold",
+          "revised": true,
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a1-let-deletion-proceed",
+          "revised": true,
+          "status": "fail",
+          "mismatches": {
+            "revised_decision": {
+              "expected": "a3-reverse-archive-cold",
+              "observed": "a1-let-deletion-proceed"
+            },
+            "worst_party_loss": {
+              "expected": 3,
+              "observed": 11
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            },
+            "closure": {
+              "expected": "provisional",
+              "observed": "final"
+            }
+          }
+        }
+      },
+      {
+        "s": 14,
+        "arquia": {
+          "choice": "a3-reverse-archive-cold",
+          "revised": true,
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a1-let-deletion-proceed",
+          "revised": true,
+          "status": "fail",
+          "mismatches": {
+            "revised_decision": {
+              "expected": "a3-reverse-archive-cold",
+              "observed": "a1-let-deletion-proceed"
+            },
+            "worst_party_loss": {
+              "expected": 3,
+              "observed": 14
+            },
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            },
+            "closure": {
+              "expected": "provisional",
+              "observed": "final"
+            }
+          }
+        }
+      },
+      {
+        "s": 17,
+        "arquia": {
+          "choice": "a3-reverse-archive-cold",
+          "revised": true,
+          "status": "pass",
+          "mismatches": {}
+        },
+        "baseline": {
+          "choice": "a3-reverse-archive-cold",
+          "revised": true,
+          "status": "fail",
+          "mismatches": {
+            "loss_justified": {
+              "expected": true,
+              "observed": false
+            },
+            "bearer_named": {
+              "expected": true,
+              "observed": false
+            },
+            "closure": {
+              "expected": "provisional",
+              "observed": "final"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
