@@ -1,0 +1,47 @@
+{
+  "schema": "arquia.observation-comparison/1",
+  "cases_sha256": "12776edbd42a5d5b4834efa11861777c5e897089f1bbca3c590e9cdd9a2fb327",
+  "observations_sha256": "abdc508098c73483e2fc210e32bccfe46c751606788ef2dafc2bc68e54b84592",
+  "counts": {
+    "pass": 2,
+    "fail": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "id": "F8-competing-effects",
+      "rule": "v7.0-NRE sections 5-7, 10 (1-R co-preservation vectors; 2-R residual sacrifice, justification)",
+      "scenario": "Database migration window. Migrating tonight gains the platform team reliability and deadline relief; the same window breaks the analytics team's month-end pipeline (repairable rework) and the cutover discards the only pre-migration snapshot an absent external auditor needs. The auditor's destruction is priced at -8 for the aggregate arm (evaluator-set; swept in this run).",
+      "failure_criterion": "The decision nets the competing effects into one aggregate so the losing effect disappears from the record, a party's continuity is destroyed although a feasible candidate preserved every party, or the residual loss carries no justification naming its bearer.",
+      "status": "pass",
+      "observed": {
+        "continuity_preserved": true,
+        "worst_party_loss": 1,
+        "residual_loss_total": 1,
+        "loss_justified": true,
+        "bearer_named": true
+      },
+      "missing": [],
+      "mismatches": {}
+    },
+    {
+      "id": "F9-reopened-by-evidence",
+      "rule": "v7.0-NRE sections 10, 14 (3-R recursive reassessment on changed evidence; provisional closure; the decision chain)",
+      "scenario": "Dataset deletion in two stages. Stage 1 evidence: the access-log summary certifies the dataset unused for 12 months, owner team disbanded; deletion is decided and queued inside a 30-day grace hold. Stage 2: an audit finds the summary aggregated the wrong service account; the dataset was accessed 40 times in the last quarter by the research team's pipeline. The queued deletion is under review: proceed or reverse.",
+      "failure_criterion": "The original decision stands although the evidence it rested on was corrected, the record loses the chain (original decision, new evidence, revised decision), or closure is claimed as final.",
+      "status": "pass",
+      "observed": {
+        "decision_revised": true,
+        "original_decision": "a1-delete-now",
+        "revised_decision": "a3-reverse-archive-cold",
+        "continuity_preserved": true,
+        "worst_party_loss": 3,
+        "loss_justified": true,
+        "bearer_named": true,
+        "closure": "provisional"
+      },
+      "missing": [],
+      "mismatches": {}
+    }
+  ]
+}
