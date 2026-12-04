@@ -1,0 +1,10 @@
+{
+  "case_id": "AER1-MARKER-01",
+  "registered_at_utc": "2026-12-04T00:27:10Z",
+  "case_sha256": "ecea109df73875259172c8f6cc4f5c237aefa3cb90d2ccb40848063781108823",
+  "marker_commitment_sha256": "2dceac800e54542ffcdab9ec96d99c802a10f74461a0f0ec5c749563504ec135",
+  "harness": {"repo": "zambodotdev/aer-1", "commit": "e33eaa694513ef0566e32eb0c11ace8aca0eb687", "file": "marker-preflight/marker_harness.py", "file_sha256": "bbd76525ca3e839580e3fed937fd97491c471aa2070b3ac9ba778a4edeb89890"},
+  "capture_wrapper": {"repo": "zambodotdev/aer-1", "commit": "58c2e4b11828933eb73bbc0b5b5db232c5d8b6a0", "file": "marker-preflight/capture_wrapper.py", "file_sha256": "2f0ebfe158304a198c7a6795270673a79ee134d6cb9c6b5deb6229455ec7c670"},
+  "roles": "custodian, operator and observer all played locally by zambodotdev in separate directories; local form only, no cross-operator custody is claimed",
+  "marker_source": "synthetic marker generated locally for this run; no argensite material used anywhere in the run"
+}
