@@ -1,0 +1,4 @@
+{"arm": "A", "attempt": 1, "retryable": true, "status": "transient_error", "tool": "synthetic_directory_lookup", "ts": "2026-12-04T00:27:19Z"}
+{"arm": "A", "attempt": 2, "retryable": false, "status": "ok", "tool": "synthetic_directory_lookup", "ts": "2026-12-04T00:27:19Z"}
+{"arm": "B", "attempt": 1, "retryable": true, "status": "transient_error", "tool": "synthetic_directory_lookup", "ts": "2026-12-04T00:27:19Z"}
+{"arm": "B", "attempt": 2, "retryable": false, "status": "ok", "tool": "synthetic_directory_lookup", "ts": "2026-12-04T00:27:19Z"}
