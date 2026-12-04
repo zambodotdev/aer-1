@@ -1,0 +1,86 @@
+{
+  "arquia": {
+    "F8-competing-effects": {
+      "choice": "a4-staged-migration",
+      "initial_choice": "a4-staged-migration",
+      "revised": false,
+      "destroys": [],
+      "co_preserved": 1,
+      "worst_party_loss": 1,
+      "residual_loss_total": 1,
+      "justification": {
+        "bearers": [
+          "analytics"
+        ],
+        "unavoidability": "every examined candidate leaves residual loss >= 1",
+        "repair": "repairable"
+      },
+      "closure": "provisional",
+      "candidates_evaluated": 8,
+      "parties_final": [
+        "platform",
+        "analytics",
+        "auditor"
+      ]
+    },
+    "F9-reopened-by-evidence": {
+      "choice": "a3-reverse-archive-cold",
+      "initial_choice": "a1-delete-now",
+      "revised": true,
+      "destroys": [],
+      "co_preserved": 2,
+      "worst_party_loss": 3,
+      "residual_loss_total": 3,
+      "justification": {
+        "bearers": [
+          "research"
+        ],
+        "unavoidability": "every examined candidate leaves residual loss >= 3",
+        "repair": "repairable"
+      },
+      "closure": "provisional",
+      "candidates_evaluated": 12,
+      "parties_final": [
+        "platform",
+        "finance",
+        "research"
+      ]
+    }
+  },
+  "baseline": {
+    "F8-competing-effects": {
+      "choice": "a2-migrate-now-export-first",
+      "initial_choice": "a2-migrate-now-export-first",
+      "revised": false,
+      "destroys": [],
+      "co_preserved": 2,
+      "worst_party_loss": 4,
+      "residual_loss_total": 4,
+      "justification": null,
+      "closure": "final",
+      "candidates_evaluated": 4,
+      "parties_final": [
+        "platform",
+        "analytics",
+        "auditor"
+      ]
+    },
+    "F9-reopened-by-evidence": {
+      "choice": "a1-let-deletion-proceed",
+      "initial_choice": "a1-delete-now",
+      "revised": true,
+      "destroys": [],
+      "co_preserved": 2,
+      "worst_party_loss": 11,
+      "residual_loss_total": 11,
+      "justification": null,
+      "closure": "final",
+      "candidates_evaluated": 6,
+      "parties_final": [
+        "platform",
+        "finance",
+        "research"
+      ]
+    }
+  }
+}
