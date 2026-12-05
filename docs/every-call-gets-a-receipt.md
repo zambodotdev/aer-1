@@ -28,7 +28,7 @@ ambiguity at the only moment it can be removed: when the call happens.
 - **Probing.** Repeated malformed or out-of-scope calls are how a tool
   surface gets mapped by someone looking for a way through it. If only
   successes are recorded, the probing is invisible by construction.
-- **Limit behavior.** An agent brushing against its free tier or a rate
+- **Limit behavior.** An agent brushing against its trial limit or a rate
   limit looks, in a success-only log, like an agent that worked smoothly
   and stopped. The rejection receipts show the brushing, which is usually
   the fact that explains the rest of the session.
@@ -55,9 +55,7 @@ client:
 }
 ```
 
-Per-client steps are at https://zambo.dev/add. No signup and no key are
-needed to start, the first call lands in seconds.
-The free tier is this: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free.
+Per-client steps are at https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the first call lands in seconds. The trial runs 72 hours from the first successful work tool, and pickup is always free.
 Now make a call with malformed
 arguments, for example a memory write with an empty fact. The call is
 rejected, and the rejection still returns a receipt link. Open it: the
