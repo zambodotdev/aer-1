@@ -35,10 +35,7 @@ To produce records of your own to check, add the endpoint to an MCP client:
 }
 ```
 
-Per-client steps are at https://zambo.dev/add. No signup, no key
-needed, first call in seconds; the free tier is
-this: Every tool free once a day, plus 3 continue calls. One free wrap-up
-handover per day, and pickup is always free. This vocabulary is specified
+Per-client steps are at https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the first call lands in seconds. The trial runs 72 hours from the first successful work tool, and pickup is always free. This vocabulary is specified
 in AER-1 Section 6, so other record systems can report the same states
 the same way.
 
