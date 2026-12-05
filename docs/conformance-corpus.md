@@ -27,7 +27,7 @@ The current published set, kit v1.5.7:
   reporting rule (see [Four outcomes, never two](./four-outcomes.md)).
 
 The index of the set is the corpus record at
-https://zambo.dev/aer1/corpus.json. It lists every file in the set with its
+https://zambo.dev/aer-1/corpus.json. It lists every file in the set with its
 SHA-256 digest, the evaluated-set digest for the whole corpus, and the
 runners. The same bytes are archived on Zenodo under DOI
 10.5281/zenodo.23677115, so the set you test against cannot quietly change
@@ -117,10 +117,7 @@ from a live endpoint, produce a real receipt and check it:
 ```
 
 Add that to your MCP client (per-client steps at https://zambo.dev/add),
-make any call, and open the receipt link the call returns. There is no
-signup and no key needed to start, the first call lands in seconds, and the
-free tier is this: Every tool free once a day, plus 3 continue calls. One
-free wrap-up handover per day, and pickup is always free. One worked example,
+make any call, and open the receipt link the call returns. The 72-hour free trial starts after the first successful work tool: verify an email, receive a private access key, no card and no account. Handover pickup is always free. One worked example,
 already public: https://zambo.dev/run/ef28b4c2-4355-479e-bd43-22a05122a574
 
 Why the receipt exists even when a call is rejected is covered in
