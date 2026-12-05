@@ -85,5 +85,5 @@ to successful receipts, and it is stated in full in
 
 ## Closing note
 
-The rule costs nothing to test at free-tier volume. Where calls run all
+The rule costs nothing to test on the 72-hour free trial. Where calls run all
 day, a Day Pass is $0.99 USDC on Base for 24 hours and the Zambo Pass is $29 for 30 days, one payment. The recording rule is the same at every tier.
