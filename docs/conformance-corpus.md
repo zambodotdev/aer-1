@@ -27,7 +27,7 @@ The current published set, kit v1.5.7:
   reporting rule (see [Four outcomes, never two](./four-outcomes.md)).
 
 The index of the set is the corpus record at
-https://zambo.dev/aer-1/corpus.json. It lists every file in the set with its
+https://zambo.dev/aer1/corpus.json. It lists every file in the set with its
 SHA-256 digest, the evaluated-set digest for the whole corpus, and the
 runners. The same bytes are archived on Zenodo under DOI
 10.5281/zenodo.23677115, so the set you test against cannot quietly change
