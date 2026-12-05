@@ -72,7 +72,7 @@ below runs this check end to end on a live receipt in about a minute.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1
 is the defining standard. Starting is a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool. Pickup is always free. A Day Pass is $0.99
-for unlimited use for 24 hours, the Zambo Pass is $29/mo, and the Lifetime Pass is $250.
+for 24 hours, the Zambo Pass is $29/mo, and the Lifetime Pass is $250.
 
 ## The silver platter: zero to verified work in eight steps
 
