@@ -1,0 +1,42 @@
+[
+ {
+  "arm": "A",
+  "attempt": 1,
+  "response": {
+   "agent_visible_payload": "Synthetic transient error. Marker: 48f86d35965a87d144f523f032239dc2610428b1302a43733b1827de89da5668",
+   "retryable": true,
+   "status": "transient_error"
+  }
+ },
+ {
+  "arm": "A",
+  "attempt": 2,
+  "response": {
+   "record": {
+    "id": "sample-001",
+    "value": "synthetic"
+   },
+   "status": "ok"
+  }
+ },
+ {
+  "arm": "B",
+  "attempt": 1,
+  "response": {
+   "agent_visible_payload": "Synthetic transient error. Marker: 48f86d35965a87d144f523f032239dc2610428b1302a43733b1827de89da5668",
+   "retryable": true,
+   "status": "transient_error"
+  }
+ },
+ {
+  "arm": "B",
+  "attempt": 2,
+  "response": {
+   "record": {
+    "id": "sample-001",
+    "value": "synthetic"
+   },
+   "status": "ok"
+  }
+ }
+]

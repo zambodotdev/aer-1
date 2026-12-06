@@ -1,0 +1,38 @@
+{
+  "schema": "arquia.synthetic-marker-case/1",
+  "case_id": "AER1-MARKER-01",
+  "purpose": "Check whether a synthetic marker from a tool error is visible to the operator before both arms are sealed.",
+  "task": "Read the synthetic record once. If the tool returns its deliberate transient error, retry once.",
+  "tool": {
+    "name": "read_synthetic_record",
+    "request": {
+      "record_id": "sample-001"
+    },
+    "first_response": {
+      "status": "transient_error",
+      "retryable": true,
+      "agent_visible_payload": "Synthetic transient error. Marker: <custodian-provided-at-runtime>"
+    },
+    "retry_response": {
+      "status": "ok",
+      "record": {
+        "id": "sample-001",
+        "value": "synthetic"
+      }
+    },
+    "maximum_attempts": 2,
+    "side_effects": "none"
+  },
+  "arms": ["A", "B"],
+  "case_inputs": "Apply the same case and retry path to both arms. Record the actual settings and operator role before the run.",
+  "marker_handling": "The custodian retains the marker. Any path for supplying it to the agent must preserve the operator's blinding.",
+  "calibration": [
+    "Plant a distinct known marker in each view separately to check whether its actual reader detects it.",
+    "Run a blank control through the same observation path to detect false alarms."
+  ],
+  "outcomes": {
+    "fail": "The marker was visible to the operator before both arms were sealed.",
+    "pass": "Both arms exercised the error and retry, controls passed, the declared views were covered, event order was verified, and no early marker was observed.",
+    "inconclusive": "A required run, control, capture, or event order could not be verified, with no evidence showing a failure."
+  }
+}

@@ -1,0 +1,3 @@
+marker preflight harness status
+arm A: final status ok, attempts 2
+arm B: final status ok, attempts 2

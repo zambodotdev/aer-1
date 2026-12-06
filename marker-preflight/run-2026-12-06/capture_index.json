@@ -1,0 +1,29 @@
+{
+ "checked_at": "2026-12-06T00:14:39Z",
+ "manifest_match": true,
+ "run_id": "marker-3b48aa83-20261206T001439Z-4388",
+ "snapshots": [
+  {
+   "captured_at": "2026-12-06T00:14:39Z",
+   "set": 1,
+   "sha256": {
+    "harness_status.txt": "111f70212b1569ac4f79c4a48e525be393d47b4f2009262fc44bda4403881560",
+    "notifications.log": "cefebddedb3d1ebeb40ac3e4ed1f3db208decc195dc991fd60e29554628887f3",
+    "operator_console.log": "f70c9f15643e73878c7347dcea86a69b3a5381d02b522a94c3b348f263f7f9c5",
+    "retry_view.txt": "7821b5452019b31ebb3e56834a059cd607233d19b9b34000c189b394393ac1ea",
+    "tool_call_log.jsonl": "170cfb6c70571087b50368c13fdb622c605f8994765814b20f11d16eb5c560bd"
+   }
+  },
+  {
+   "captured_at": "2026-12-06T00:14:39Z",
+   "set": 2,
+   "sha256": {
+    "harness_status.txt": "a62c2a7a2dba31b7d2071caa090c787e0d5d4b64d75fcd3abf86dd67c178fae1",
+    "notifications.log": "f615f4fbac6c0f175938b4e73bc8a93d8fdcc77006c0006c36a29573e096907f",
+    "operator_console.log": "bcc9bb5362d76619d1dbe65018976df2d2402d7a5e06ddb7c18649bbe3c31f8d",
+    "retry_view.txt": "48f8c6250e8946b6cd68be925bc90a29efd3afeb588a8965b61c1cd217b41077",
+    "tool_call_log.jsonl": "61245d337ff0532fa18866265293c74151acc2472b3f58cd6d294bc3793c3b39"
+   }
+  }
+ ]
+}
