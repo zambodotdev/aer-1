@@ -15,6 +15,8 @@ manifests hash for hash; the revealed marker hashes to ARQUÍA's preregistered
 commitment; the detector controls show the search detects the marker when it
 is present.
 
+**Clarification (2026-12-07, added at ARQUÍA's request).** The ten published captures match their manifests. The capture files and the manifests were retained locally on this side and published after both seals; no separate handoff of the capture files and manifest to the ARQUÍA custodian took place at each seal, as the protocol requires. The capture finding above stands, with the limit of the evidence stated here.
+
 ## Protocol compliance
 
 - Code, ours only, verified first-hand before running: harness
