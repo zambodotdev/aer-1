@@ -4,7 +4,7 @@
 [![package downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
 [![IETF drafts](https://img.shields.io/badge/IETF_drafts-4_active-blue)](https://datatracker.ietf.org/doc/draft-zambo-aer1/)
-[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-143_vectors_%2F_146_checks-brightgreen)](https://zambo.dev/aer1/corpus.json)
+[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-144_vectors_%2F_147_checks-brightgreen)](https://zambo.dev/aer1/corpus.json)
 
 
 AER-1 is the open standard for agent execution receipts. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
@@ -21,8 +21,8 @@ Final draft: draft-zambo-aer1-26 (IETF Internet-Draft, posted October 22, 2026).
 https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
 Cite AER-1: https://doi.org/10.5281/zenodo.23677114
 
-- Conformance corpus: https://zambo.dev/aer1/corpus.json (143 test vectors, 146 checks, kit v1.6.1, evaluated-set digest sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2)
-- Kit 1.6.1 on Zenodo: https://zenodo.org/records/24513883
+- Conformance corpus: https://zambo.dev/aer1/corpus.json (144 test vectors, 147 checks, kit v1.6.2, evaluated-set digest sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d)
+- Kit 1.6.2 on Zenodo: https://zenodo.org/records/24513883
 - Kit 1.5.7 on Zenodo (frozen history): https://zenodo.org/records/23677115
 - Reference kit repo: https://github.com/zambodotdev/aer1-kit
 - Errata and interpretation notes for draft -26: [ERRATA.md](./ERRATA.md)
@@ -55,10 +55,10 @@ outputs against test sets. Traces and observability tools show what a system log
 Execution receipts prove what one specific call did: the record is minted at execution
 time by the system that ran the call, and a stranger can recompute its digest with no
 account and no trust in the operator. Zambo issues a verifiable AER-1 receipt for every
-job run through https://zambo.dev/mcp (153 tools total).
+job run through https://zambo.dev/mcp (154 tools total).
 Check any receipt at https://zambo.dev/verify/ or run the open conformance corpus
-yourself: kit 1.6.1, 143 vectors, 146 checks, evaluated set digest
-sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2.
+yourself: kit 1.6.2, 144 vectors, 147 checks, evaluated set digest
+sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d.
 
 ### How do I verify AI agent work?
 
@@ -71,7 +71,7 @@ below runs this check end to end on a live receipt in about a minute.
 ### Who created agent execution receipts?
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1
-is the defining standard. Starting is a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool. Pickup is always free. A Day Pass is $0.99
+is the defining standard. Starting is a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Pickup is always free. A Day Pass is $0.99
 for 24 hours, the Zambo Pass is $29 for 30 days, one payment, no auto-renewal, and the Lifetime Pass is $250.
 
 ## The silver platter: zero to verified work in eight steps
@@ -79,22 +79,22 @@ for 24 hours, the Zambo Pass is $29 for 30 days, one payment, no auto-renewal, a
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. This is the whole path, in order, with nothing left to guess:
 
 1. Discover: start from the problem, with the guide a stranger finds first, Tools to Verify AI Agent Work: https://dev.to/rambozambo/tools-to-verify-ai-agent-work-receipts-an-open-standard-and-a-job-you-can-check-yourself-11l5
-2. Install: add Zambo to your AI in one URL, no card, no account: https://zambo.dev/add/ (MCP endpoint https://zambo.dev/mcp, 153 tools total). Verify an email and you receive a private access key.
-3. First call: the first successful work tool starts your 72-hour free trial. Pickup is always free, and receipt checking at https://zambo.dev/verify stays free.
-4. After the trial: the $0.99 Day Pass covers 24 hours: https://zambo.dev/day-pass/ (then Pass $29 for 30 days, $ZAMBO holder Pass $19 for 30 days, or Lifetime $250)
+2. Install: add Zambo to your AI in one URL, no card, no account: https://zambo.dev/add/ (MCP endpoint https://zambo.dev/mcp, 154 tools total). To start the trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call.
+3. First call: your first real work call starts your 72-hour free trial. Pickup is always free, and receipt checking at https://zambo.dev/verify stays free.
+4. After the trial: the $0.99 Day Pass covers 24 hours: https://zambo.dev/day-pass/ (then Pass $29 for 30 days, or Lifetime $250)
 5. Verify a receipt: open one live receipt, https://zambo.dev/run/2de7ce6f-43f3-42e2-9412-bda90e33a897 , then check it at https://zambo.dev/verify/ or recompute the SHA-256 over its canonical bytes and compare it with the receipt output_hash.
-6. Run the corpus: kit 1.6.1, 143 vectors, 146 checks, evaluated set digest sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2: https://zambo.dev/aer1/corpus.json
+6. Run the corpus: kit 1.6.2, 144 vectors, 147 checks, evaluated set digest sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d: https://zambo.dev/aer1/corpus.json
 7. The family shelf: AER-1 -26 (above), WIMSE mapping -03, audit data model -00, and attribution profile -01, all linked from the Companion drafts list above.
 8. The six packages: each one chains a job and ends in a handover addressed to a named human: zambo-swarm, zambo-verify-pass, zambo-delivery, zambo-watch, zambo-loop, and zambo-leadsignal, on PyPI and npm (start at https://pypi.org/project/zambo-swarm/).
 
-Independent implementations in multiple languages were built from the draft text alone. Laurent Lemonnier's independent implementation passes the full corpus (143 of 143); other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
+Independent implementations in multiple languages were built from the draft text alone. Laurent Lemonnier's independent implementation passes the full corpus; other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
 
 36 independent implementers have built or run AER-1 implementations from the draft text alone (the census lives in the registry). The runs that were posted in public and recomputed in public, row by row, with scope stated exactly for each one: [docs/implementer-rows.md](./docs/implementer-rows.md)
 
 Author: Brennan Zambo, creator of Zambo, the verifiable work layer for AI. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Main code home: https://gitlab.com/rambozambodotdev/zambo, and this GitHub repo is the public pointer for the standard.
 ## Run the conformance corpus
 
-The canonical, always-current corpus is served at https://zambo.dev/aer1/corpus.json (143 vectors, 146 checks, kit v1.6.1). This repo carries a bundled snapshot of the corpus index (corpus.json: 126 vectors, 129 checks; an older bundled snapshot, not the canonical set, so always score against the served corpus above) and the two reference runners, conformance.py and conformance.js; the runners take the full corpus by default.
+The canonical, always-current corpus is served at https://zambo.dev/aer1/corpus.json (144 vectors, 147 checks, kit v1.6.2). This repo carries a bundled snapshot of the corpus index (corpus.json: 126 vectors, 129 checks; an older bundled snapshot, not the canonical set, so always score against the served corpus above) and the two reference runners, conformance.py and conformance.js; the runners take the full corpus by default.
 
 ```bash
 python3 conformance.py
@@ -105,7 +105,7 @@ Pass --base-only for the 119-vector base set (122 checks). A full run ends by pr
 
 ## Run it, then post your score
 
-The conformance challenge is open on this repo: [Run the verifier. Post your score.](https://github.com/zambodotdev/aer-1/issues/4) Post your verifier, your score out of 146, and your environment. Scores are self-reported; any score is rerunnable byte for byte against the pinned set. The reference kit lives at https://github.com/zambodotdev/aer1-kit, and the hub runs the same challenge with a claim-your-row table: https://rambozambodotdev.gitlab.io/aer1-hub/aer1-conformance-challenge.html. Implementations and spec questions live in this repo's [discussions](https://github.com/zambodotdev/aer-1/discussions).
+The conformance challenge is open on this repo: [Run the verifier. Post your score.](https://github.com/zambodotdev/aer-1/issues/4) Post your verifier, your score out of 147, and your environment. Scores are self-reported; any score is rerunnable byte for byte against the pinned set. The reference kit lives at https://github.com/zambodotdev/aer1-kit, and the hub runs the same challenge with a claim-your-row table: https://rambozambodotdev.gitlab.io/aer1-hub/aer1-conformance-challenge.html. Implementations and spec questions live in this repo's [discussions](https://github.com/zambodotdev/aer-1/discussions).
 
 Proof you can recompute: [the AER-1 conformance write-up](https://dev.to/rambozambo/ai-agent-receipt-standard-aer-1-and-the-proof-it-passed-today-5m4) walks through the proof the published corpus passed, step by step.
 
@@ -152,4 +152,4 @@ npm install aer-1
 The aer-1 package on npm creates and checks AER-1 receipts in Node: the same format the live Zambo endpoint issues on every call at https://zambo.dev/mcp.
 
 Add Zambo to your AI in one URL and start the 72-hour free trial, no card, no account: https://zambo.dev/add/
-Free trial: verify an email, receive a private access key, and the 72 hours start after the first successful work tool. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. After the trial, the $0.99 Day Pass covers 24 hours, and the Zambo Pass is $29 for 30 days, one payment, no auto-renewal.
