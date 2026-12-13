@@ -35,7 +35,7 @@ To produce records of your own to check, add the endpoint to an MCP client:
 }
 ```
 
-Per-client steps are at https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the first call lands in seconds. The trial runs 72 hours from the first successful work tool, and pickup is always free. This vocabulary is specified
+Per-client steps are at https://zambo.dev/add. To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account, and the first call lands in seconds. The trial runs 72 hours from the first successful work tool, and pickup is always free. This vocabulary is specified
 in AER-1 Section 6, so other record systems can report the same states
 the same way.
 
