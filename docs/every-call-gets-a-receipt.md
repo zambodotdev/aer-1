@@ -55,7 +55,7 @@ client:
 }
 ```
 
-Per-client steps are at https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the first call lands in seconds. The trial runs 72 hours from the first successful work tool, and pickup is always free.
+Per-client steps are at https://zambo.dev/add. To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account, and the first call lands in seconds. The trial runs 72 hours from the first successful work tool, and pickup is always free.
 Now make a call with malformed
 arguments, for example a memory write with an empty fact. The call is
 rejected, and the rejection still returns a receipt link. Open it: the
