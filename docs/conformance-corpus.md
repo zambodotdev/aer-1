@@ -117,7 +117,7 @@ from a live endpoint, produce a real receipt and check it:
 ```
 
 Add that to your MCP client (per-client steps at https://zambo.dev/add),
-make any call, and open the receipt link the call returns. The 72-hour free trial starts after the first successful work tool: verify an email, receive a private access key, no card and no account. Handover pickup is always free. One worked example,
+make any call, and open the receipt link the call returns. To start the 72-hour free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. Handover pickup is always free. One worked example,
 already public: https://zambo.dev/run/ef28b4c2-4355-479e-bd43-22a05122a574
 
 Why the receipt exists even when a call is rejected is covered in
