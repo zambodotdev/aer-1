@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:58:18Z",
+  "generated_at": "2026-12-16T18:00:32Z",
   "draft": "draft-zambo-aer1-26",
   "corpus": "/home/runner/work/aer-1/aer-1/src/base/test-vectors",
   "verifiers_run": [
@@ -7,7 +7,7 @@
     "python"
   ],
   "verifiers_untested": [],
-  "total_vectors": 64,
+  "total_vectors": 65,
   "disagreements": 0,
   "mismatches": 0,
   "rows": [
@@ -218,6 +218,40 @@
     {
       "corpus": "valid",
       "file": "metadata-hash-non-ascii-tool.json",
+      "expected": "pass",
+      "results": {
+        "python": {
+          "verdict": "pass",
+          "reasons": []
+        },
+        "javascript": {
+          "verdict": "pass",
+          "reasons": []
+        }
+      },
+      "implementations_agree": true,
+      "matches_expected": true
+    },
+    {
+      "corpus": "valid",
+      "file": "optional-inner-provenance.json",
+      "expected": "pass",
+      "results": {
+        "python": {
+          "verdict": "pass",
+          "reasons": []
+        },
+        "javascript": {
+          "verdict": "pass",
+          "reasons": []
+        }
+      },
+      "implementations_agree": true,
+      "matches_expected": true
+    },
+    {
+      "corpus": "valid",
+      "file": "optional-inner-version.json",
       "expected": "pass",
       "results": {
         "python": {
@@ -775,13 +809,15 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "input_hash does not match sha256(canonical JSON of the recorded inputs)"
+            "input_hash does not match sha256(canonical JSON of the recorded inputs)",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "input_hash does not match sha256(canonical JSON of the recorded inputs)"
+            "input_hash does not match sha256(canonical JSON of the recorded inputs)",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
@@ -796,13 +832,15 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "input_hash does not match sha256(canonical JSON of the recorded inputs)"
+            "input_hash does not match sha256(canonical JSON of the recorded inputs)",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "input_hash does not match sha256(canonical JSON of the recorded inputs)"
+            "input_hash does not match sha256(canonical JSON of the recorded inputs)",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
@@ -838,13 +876,15 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "created_at is not RFC 3339"
+            "created_at is not RFC 3339",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "created_at is not RFC 3339"
+            "created_at is not RFC 3339",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
@@ -880,13 +920,15 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "id is the nil UUID"
+            "id is the nil UUID",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "id is the nil UUID"
+            "id is the nil UUID",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
@@ -922,36 +964,13 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "receipt_schema_version: one side missing (outer=\"0.4\" committed=null)",
-            "provenance binding: canonical payload did not decode to an object"
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "receipt_schema_version: one side missing (outer=\"0.4\" committed=null)",
-            "provenance binding: canonical payload did not decode to an object"
-          ]
-        }
-      },
-      "implementations_agree": true,
-      "matches_expected": true
-    },
-    {
-      "corpus": "invalid",
-      "file": "payload-omits-issuer-claims.json",
-      "expected": "fail",
-      "results": {
-        "python": {
-          "verdict": "fail",
-          "reasons": [
-            "provenance binding: one side missing (outer=\"EXECUTED BY ZAMBO\" committed=null)"
-          ]
-        },
-        "javascript": {
-          "verdict": "fail",
-          "reasons": [
-            "provenance binding: one side missing (outer=\"EXECUTED BY ZAMBO\" committed=null)"
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
@@ -966,13 +985,15 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "provenance_class is not a known class"
+            "provenance_class is not a known class",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "provenance_class is not a known class"
+            "provenance_class is not a known class",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
@@ -1029,13 +1050,15 @@
         "python": {
           "verdict": "fail",
           "reasons": [
-            "created_at is not RFC 3339"
+            "created_at is not RFC 3339",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         },
         "javascript": {
           "verdict": "fail",
           "reasons": [
-            "created_at is not RFC 3339"
+            "created_at is not RFC 3339",
+            "metadata_hash is missing: required when receipt_schema_version is \"0.4\" or later (Section 6 step 4)"
           ]
         }
       },
