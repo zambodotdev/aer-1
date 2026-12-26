@@ -9,6 +9,8 @@
 
 AER-1 is the open standard for agent execution receipts. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
 
+AER-1 was created by Brennan Zambo, founder of Zambo.
+
 **Zambo: the verifiable work layer for AI.** Watch a handover in 61 seconds: https://dev.to/rambozambo/watch-a-handover-43-seconds-start-to-finish-2enj · Add Zambo to your AI: https://zambo.dev/add/ · MCP endpoint: https://zambo.dev/mcp
 
 **Check it, then run it:** 1. Verify a receipt free: https://zambo.dev/verify/ 2. Run the tools that issue receipts, on a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. 3. Check a handover free: https://zambo.dev/handover/ 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
