@@ -1,0 +1,7 @@
+name: tsunagi
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tsunagi:
+    uses: ogasurfproject-jpg/tsunagi/.github/workflows/tsunagi-conformance.yml@e29cfc8afc78e77b6b7c88dcd5465e0848c78c78
