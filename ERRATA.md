@@ -159,12 +159,62 @@ exponent-notation entry_count (the recorded forms are integers,
 5.0, and one string form), so no published conformance verdict
 changes, and every result reported against kit v1.5.7 stands.
 
+## E-2027-01-02-1: JS runner canonicalization lost __proto__ members and reordered whole-number names
+
+Reported by Toshikatsu Oga, The HORIZONs Co., Ltd., by email on
+2027-01-02 under this project's security policy, before any public
+disclosure. Verified against the kit code before this note was
+written.
+
+The finding: in the JavaScript reference runner (conformance.js in
+this repo, and base/conformance.cjs in the aer1-kit repo),
+canonicalJson rebuilt the sorted value as a plain object and then
+stringified it. Two kinds of member names do not survive that
+rebuild:
+
+1. A member named __proto__ is lost. The assignment sets the
+object's prototype instead of adding a member, so the runner wrote
+the same canonical bytes for {"amount": 5} and {"amount": 5,
+"__proto__": {"amount": 900}}: two different recorded inputs, one
+input_hash. The Python runner keeps the member and refuses such a
+receipt, so the two runners disagreed, and the JS runner's verdict
+was the wrong one.
+
+2. Whole-number member names come out in number order, whatever
+order the sort produced, because the engine orders integer-like
+keys numerically inside an object. For {"10": 1, "9": 1} the JS
+runner wrote {"9":1,"10":1}; the Python runner writes
+{"10":1,"9":1}, the order Section 7.1 asks for. An honest receipt
+with such names passed in one runner and failed in the other.
+
+The resolution is a runner fix, not an interpretation: the draft's
+Section 7.1 order was always the governing reading, and the Python
+runner always followed it. canonicalJson now writes the string
+directly, with no object in between (keys sorted by code point at
+every level, values written recursively), and the object-rebuild
+helper is removed. Fixed 2027-01-02 in this repo (the commit
+carrying this note) and in aer1-kit commit
+728f9c40a6701684df279b7870df2183723f34a7.
+
+No published result changes. No file in the published corpus
+(kit 1.6.2, 144 vectors, 147 checks, evaluated-set digest
+sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d)
+holds a member name of either kind; the corpus manifest contains
+no runner files, so the corpus record and its digest are untouched.
+After the fix, the JS runner's output on the full published suite
+is byte-identical to the pre-fix output, and its canonical bytes
+match the Python runner on 3,000 randomly generated objects
+including names of both kinds.
+
 ## Status
 
 These findings are closed by this note. Draft -26 is unchanged and
 closed; the corpus and kit v1.5.7 are unchanged; conformance outcomes
 are unchanged. E-2026-11-15-3 additionally records a JS runner loader
 defect whose fix is queued for the kit's next release; it changes no
-verdict on the frozen corpus. Questions and further findings are welcome in this
+verdict on the frozen corpus. E-2027-01-02-1 records a JS runner
+canonicalization defect in the current kit line; its fix shipped
+2027-01-02 in both JavaScript copies, and it changes no verdict on
+the published corpus (kit 1.6.2). Questions and further findings are welcome in this
 repo's discussions:
 https://github.com/zambodotdev/aer-1/discussions

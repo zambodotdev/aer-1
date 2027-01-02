@@ -319,6 +319,13 @@ function findDuplicateMemberName(text) {
 // member names sorted by Unicode code point at every object level, no
 // whitespace, string escaping matched to Python json.dumps with
 // ensure_ascii=True via jsonAsciiV07 (defined below; hoisted).
+// canonicalJson writes the string directly, never through an
+// intermediate object: rebuilding a plain object loses a member named
+// __proto__ (the assignment sets the prototype instead) and lets the
+// engine reorder whole-number member names numerically, so two
+// different inputs could share one digest and honest inputs could
+// serialize against the Section 7.1 order. (Reported by Toshikatsu
+// Oga, The HORIZONs Co., Ltd., 2027-01-02; see ERRATA.md.)
 function compareCodePoints(a, b) {
     const aa = Array.from(a);
     const bb = Array.from(b);
@@ -330,20 +337,16 @@ function compareCodePoints(a, b) {
     return aa.length - bb.length;
 }
 
-function sortKeysDeep(v) {
-    if (Array.isArray(v)) return v.map(sortKeysDeep);
-    if (v !== null && typeof v === "object") {
-        const out = {};
-        for (const k of Object.keys(v).sort(compareCodePoints)) {
-            out[k] = sortKeysDeep(v[k]);
-        }
-        return out;
-    }
-    return v;
-}
-
 function canonicalJson(value) {
-    return jsonAsciiV07(JSON.stringify(sortKeysDeep(value)));
+    const write = (v) => {
+        if (Array.isArray(v)) return "[" + v.map(write).join(",") + "]";
+        if (v !== null && typeof v === "object") {
+            return "{" + Object.keys(v).sort(compareCodePoints)
+                .map((k) => JSON.stringify(k) + ":" + write(v[k])).join(",") + "}";
+        }
+        return JSON.stringify(v);
+    };
+    return jsonAsciiV07(write(value));
 }
 
 // Evaluated-set registry (trace_hound, Switchboard post #4355):
